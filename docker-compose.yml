@@ -1,6 +1,7 @@
 version: '3.8'
 
 services:
+  # 3D Flower web application service
   flower:
     build: .
     ports:
